@@ -1,0 +1,1 @@
+https://docs.dmoj.ca/#/site/installation
