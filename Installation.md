@@ -1,3 +1,30 @@
+## Hướng dẫn cài đặt
+Guide này hướng dẫn cài OJ trên hệ điều hành Linux. Nếu cần cài đặt trên hệ điều hành Windows, hãy sử dụng Virtual Machine.
+
+### Cài prerequisites 
+
+(Sử dụng sudo nếu cần thiết)
+
+```
+$ apt update
+$ apt install git gcc g++ make python3-dev python3-pip libxml2-dev libxslt1-dev zlib1g-dev gettext curl redis-server
+$ curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
+$ apt install nodejs
+$ npm install -g sass postcss-cli postcss autoprefixer
+```
+
+### Tạo database
+
+OJ hiện tại chỉ hỗ trợ MariaDB. 
+
+(Sử dụng sudo nếu cần thiết)
+```
+$ apt update
+$ apt install mariadb-server libmysqlclient-dev
+```
+
+-----
+
 ## Installation
 Check out the install documentation at [docs.dmoj.ca](https://docs.dmoj.ca/#/site/installation). Almost all installation steps are the same as the docs, there is one minor change: clone this repo instead of dmoj repo.
 
